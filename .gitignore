@@ -1,0 +1,12 @@
+node_modules/
+dist/
+cdk.out/
+*.tsbuildinfo
+.env
+.env.*
+*.log
+.DS_Store
+# never commit AWS credentials or keys
+.aws/
+*.pem
+cdk-outputs.json
